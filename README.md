@@ -105,7 +105,7 @@ Licence badges use the project's SPDX identifier when GitHub detects one, or the
 ## Orbital mechanics and astrodynamics
 
 - [ANISE](https://github.com/nyx-space/anise) - Rust toolkit for SPICE-style trajectory, orientation and ephemeris work. ![Stars](https://img.shields.io/github/stars/nyx-space/anise?style=flat-square&label=%E2%AD%90)
-- [hapsira](https://github.com/pleiszenburg/hapsira) - Community fork of poliastro for astrodynamics in Python. Unmaintained (last push 2024-05-09). ![Stars](https://img.shields.io/github/stars/pleiszenburg/hapsira?style=flat-square&label=%E2%AD%90)
+- [hapsira](https://github.com/pleiszenburg/hapsira) - Community fork of poliastro for astrodynamics in Python. Unmaintained (last push 2024-05-09). Stale: last push 2024-05-09, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/pleiszenburg/hapsira?style=flat-square&label=%E2%AD%90)
 - [Nyx](https://github.com/nyx-space/nyx) - High-fidelity astrodynamics and mission-design toolkit written in Rust. ![Stars](https://img.shields.io/github/stars/nyx-space/nyx?style=flat-square&label=%E2%AD%90)
 - [Orekit](https://github.com/CS-SI/Orekit) - Low-level space dynamics library. The GitHub repository is a mirror; development happens on gitlab.orekit.org. ![Stars](https://img.shields.io/github/stars/CS-SI/Orekit?style=flat-square&label=%E2%AD%90)
 - [poliastro](https://github.com/poliastro/poliastro) - Python astrodynamics library. Archived (last push 2023-10-14); see hapsira for a community fork. ![Stars](https://img.shields.io/github/stars/poliastro/poliastro?style=flat-square&label=%E2%AD%90)
@@ -122,7 +122,7 @@ Licence badges use the project's SPDX identifier when GitHub detects one, or the
 - [GMAT](https://github.com/nasa/GMAT) - NASA's General Mission Analysis Tool for spacecraft trajectory design and optimisation. ![Stars](https://img.shields.io/github/stars/nasa/GMAT?style=flat-square&label=%E2%AD%90)
 - [NOS3](https://github.com/nasa/nos3) - NASA Operational Simulator for Small Satellites. GitHub did not detect a standard SPDX licence. ![Stars](https://img.shields.io/github/stars/nasa/nos3?style=flat-square&label=%E2%AD%90)
 - [Orbiter](https://github.com/orbitersim/orbiter) - Realistic spaceflight simulator with a long-standing add-on ecosystem. ![Stars](https://img.shields.io/github/stars/orbitersim/orbiter?style=flat-square&label=%E2%AD%90)
-- [OSP-Magnum](https://github.com/TheOpenSpaceProgram/osp-magnum) - Open-source spaceflight game and simulation project in the spirit of Kerbal Space Program. ![Stars](https://img.shields.io/github/stars/TheOpenSpaceProgram/osp-magnum?style=flat-square&label=%E2%AD%90)
+- [OSP-Magnum](https://github.com/TheOpenSpaceProgram/osp-magnum) - Open-source spaceflight game and simulation project in the spirit of Kerbal Space Program. Stale: last push 2025-11-27, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/TheOpenSpaceProgram/osp-magnum?style=flat-square&label=%E2%AD%90)
 - [pagmo](https://github.com/esa/pagmo2) - ESA's platform for massively parallel optimisation, often used for trajectory problems. ![Stars](https://img.shields.io/github/stars/esa/pagmo2?style=flat-square&label=%E2%AD%90)
 - [Trick](https://github.com/nasa/trick) - NASA simulation framework used for flight software testbeds. Licensed under the NASA Open Source Agreement 1.3, which is not OSI-approved. ![Stars](https://img.shields.io/github/stars/nasa/trick?style=flat-square&label=%E2%AD%90)
 
@@ -153,7 +153,7 @@ Licence badges use the project's SPDX identifier when GitHub detects one, or the
 
 - [Gpredict](https://github.com/csete/gpredict) - Real-time satellite tracking and orbit prediction application. ![Stars](https://img.shields.io/github/stars/csete/gpredict?style=flat-square&label=%E2%AD%90)
 - [KeepTrack](https://github.com/thkruz/keeptrack.space) - Browser-based space-object visualisation and tracking workbench. ![Stars](https://img.shields.io/github/stars/thkruz/keeptrack.space?style=flat-square&label=%E2%AD%90)
-- [orbit-predictor](https://github.com/satellogic/orbit-predictor) - Python library for satellite pass prediction from TLEs. Unmaintained (last push 2025-06-16). ![Stars](https://img.shields.io/github/stars/satellogic/orbit-predictor?style=flat-square&label=%E2%AD%90)
+- [orbit-predictor](https://github.com/satellogic/orbit-predictor) - Python library for satellite pass prediction from TLEs. Unmaintained (last push 2025-06-16). Stale: last push 2025-06-16, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/satellogic/orbit-predictor?style=flat-square&label=%E2%AD%90)
 - [satellite.js](https://github.com/shashwatak/satellite-js) - JavaScript port of the SGP4/SDP4 propagator for browser and Node.js use. ![Stars](https://img.shields.io/github/stars/shashwatak/satellite-js?style=flat-square&label=%E2%AD%90)
 
 ## Launch data and APIs
@@ -172,7 +172,7 @@ Open data and official examples for launch sites. The snapshot in `data/launch-p
 ## CubeSat
 
 - [libcsp](https://github.com/libcsp/libcsp) - Cubed Satellite Protocol, a small network-layer stack used on many CubeSats. ![Stars](https://img.shields.io/github/stars/libcsp/libcsp?style=flat-square&label=%E2%AD%90)
-- [OpenLST](https://github.com/OpenLST/openlst) - Open-source radio design based on the Planet Line-of-Sight Transceiver. Unmaintained (last push 2023-12-04). ![Stars](https://img.shields.io/github/stars/OpenLST/openlst?style=flat-square&label=%E2%AD%90)
+- [OpenLST](https://github.com/OpenLST/openlst) - Open-source radio design based on the Planet Line-of-Sight Transceiver. Unmaintained (last push 2023-12-04). Stale: last push 2023-12-04, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/OpenLST/openlst?style=flat-square&label=%E2%AD%90)
 
 ## Visualisation
 
@@ -217,8 +217,8 @@ Latest Starship flights and events at Starbase, Texas, from Launch Library 2, pl
 
 Community tools that track or decode Starbase webcasts:
 
-- [Starship Telemetry](https://github.com/chrisjbillington/starship_telemetry) - Extracts on-screen telemetry from Starship webcasts. Unmaintained (last push 2023-04-29). ![Stars](https://img.shields.io/github/stars/chrisjbillington/starship_telemetry?style=flat-square&label=%E2%AD%90)
-- [StarshipTelemetryExtractor](https://github.com/SofieBrink/StarshipTelemetryExtractor) - C# tool for reading telemetry overlays from Starship flight videos. Unmaintained (last push 2024-11-21). ![Stars](https://img.shields.io/github/stars/SofieBrink/StarshipTelemetryExtractor?style=flat-square&label=%E2%AD%90)
+- [Starship Telemetry](https://github.com/chrisjbillington/starship_telemetry) - Extracts on-screen telemetry from Starship webcasts. Unmaintained (last push 2023-04-29). Stale: last push 2023-04-29, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/chrisjbillington/starship_telemetry?style=flat-square&label=%E2%AD%90)
+- [StarshipTelemetryExtractor](https://github.com/SofieBrink/StarshipTelemetryExtractor) - C# tool for reading telemetry overlays from Starship flight videos. Unmaintained (last push 2024-11-21). Stale: last push 2024-11-21, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/SofieBrink/StarshipTelemetryExtractor?style=flat-square&label=%E2%AD%90)
 
 ## Related lists
 
